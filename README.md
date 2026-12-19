@@ -1,7 +1,27 @@
+<div align="center">
+
 # Gsplat
 
-[![CI](https://github.com/ydah/gsplat/actions/workflows/main.yml/badge.svg)](https://github.com/ydah/gsplat/actions/workflows/main.yml)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE.txt)
+<p align="center">
+  <a href="https://rubygems.org/gems/gsplat"><img src="https://img.shields.io/gem/v/gsplat?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/gsplat"><img src="https://img.shields.io/gem/dt/gsplat?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="gsplat.gemspec"><img src="https://img.shields.io/badge/Ruby-3.2%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.2.0"></a>
+  <a href="https://github.com/ydah/gsplat/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/gsplat/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-Apache--2.0-356aa0?style=flat-square" alt="Apache-2.0 license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ydah/gsplat/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/gsplat/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="https://github.com/ydah/gsplat/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/gsplat/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
+  <a href="https://rubydoc.info/gems/gsplat/1.0.0"><img src="https://img.shields.io/badge/documentation-reference-317a66?style=flat-square" alt="Documentation"></a>
+  <a href="https://github.com/ydah/gsplat/issues"><img src="https://img.shields.io/github/issues/ydah/gsplat?style=flat-square&amp;label=issues" alt="Open issues"></a>
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#documentation">Documentation</a> · <a href="#development">Development</a>
+</p>
+
+</div>
 
 Gsplat is a differentiable 3D Gaussian Splatting renderer and trainer for CRuby. It provides a
 portable `Numo::NArray` implementation, an optional C/OpenMP fast path, reverse-mode automatic

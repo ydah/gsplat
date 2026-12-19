@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>gsplat</title>
-  <path fill="#2721a6" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#3b55d8" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#30187b" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#2934d1" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M40 21l16 9v19l-16 10-16-10V30z M24 30l16 10 16-10 M40 40v18" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>gsplat — Gaussian splats forming a hummingbird</title>
+  <g transform="rotate(48 38 37)"><ellipse fill="#4765C5" cx="38" cy="37" rx="36" ry="12"/></g>
+  <g transform="rotate(22 34 47)"><ellipse fill="#6F9BF7" cx="34" cy="47" rx="30" ry="8"/></g>
+  <g transform="rotate(38 50 62)"><ellipse fill="#7B4BCC" cx="50" cy="62" rx="16" ry="25"/></g>
+  <g transform="rotate(-40 63 55)"><ellipse fill="#F95D91" cx="63" cy="55" rx="24" ry="13"/></g>
+  <g transform="rotate(0 71 41)"><ellipse fill="#F87B54" cx="71" cy="41" rx="10" ry="10"/></g>
+  <g transform="rotate(-31 35 76)"><ellipse fill="#37BCBA" cx="35" cy="76" rx="23" ry="6"/></g>
+  <g transform="rotate(-20 86 35)"><ellipse fill="#CF3D80" cx="86" cy="35" rx="13" ry="2"/></g>
+  <ellipse fill="#2E456A" cx="74" cy="39" rx="3" ry="3"/>
+  <ellipse fill="#7292FF" cx="12" cy="63" rx="4" ry="4"/>
+  <ellipse fill="#13B7A6" cx="22" cy="71" rx="3" ry="3"/>
 </svg>
